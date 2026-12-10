@@ -2,3 +2,4 @@ plots/
 __pycache__/
 warpx_data/
 ela_data/
+reduced_mirror_model/
